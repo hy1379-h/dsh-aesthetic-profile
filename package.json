@@ -1,0 +1,62 @@
+{
+  "name": "@local/dsh-aesthetic-profile",
+  "version": "0.6.0",
+  "private": true,
+  "description": "Learn a user's visual taste from images, videos and web pages, then judge whether a design matches it and say what to change.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "analyze.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "index.js",
+    "locale/*.json",
+    "media.js",
+    "palette.py",
+    "profile.js",
+    "routes.js",
+    "store.js",
+    "taste.js",
+    "tools.js",
+    "util.js",
+    "video.py"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "aesthetic",
+    "design",
+    "palette",
+    "taste",
+    "video",
+    "webpage"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/USERNAME/dsh-aesthetic-profile.git"
+  },
+  "homepage": "https://github.com/USERNAME/dsh-aesthetic-profile#readme"
+}

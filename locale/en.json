@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Aesthetic profile",
+    "description": "Collect images, videos, and links from the composer chip \"Aesthetic\", let the AI summarize your visual taste over time, and apply it to design work. The panel has three tabs: Media, Profile, and Apply. Add files or links under Media, then choose Analyze new media: the assistant in the current session views the images and updates the profile. Apply automatically to design tasks is on by default, so later sessions carry the profile in their prompt; turn it off to use the profile only when you ask. The Apply tab turns a task description into a design request with the learned taste. Everything is stored locally under ~/.dsh/aesthetic-profile. Videos cannot be watched by the model: it analyzes their title, note, and link page only. Images require an image-capable model."
+  }
+}

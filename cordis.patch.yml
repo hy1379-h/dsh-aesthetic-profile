@@ -1,0 +1,4 @@
+- insert:
+    - id: aesthetic-profile
+      name: '@local/dsh-aesthetic-profile'
+      config: {}

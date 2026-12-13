@@ -132,3 +132,30 @@ B 站不需要 cookies。
 ```
 
 没有 Config schema；`dataDir` 之外的上限写在该目录的 `store.json` 里（`maxImageMB` 默认 40，`maxVideoMB` 默认 300），修改后重新加载插件生效。图片实际上限还会与 DSH 附件服务自身的单图上限取较小值。
+
+## 安装
+
+```bash
+dsh plugin --profile web add github:hy1379-h/dsh-aesthetic-profile
+```
+
+## 运行要求
+
+插件本身是纯 JS，但下面三项能力依赖本机环境，缺失时对应功能会自动降级并在结果里说明：
+
+| 依赖 | 缺失时 |
+|---|---|
+| Python 3 + Pillow | 颜色与结构测量不可用，分析退化为纯语义判断 |
+| yt-dlp + ffmpeg | 视频链接抽帧不可用 |
+| Chrome / Edge | 网页渲染截图不可用，只剩 HTML/CSS 静态分析 |
+
+## 权限与外部服务
+
+- 所有素材存在本机 `~/.dsh/aesthetic-profile/`
+- 会调用当前 profile 配置的模型服务做审美分析
+- 会下载用户主动提供的视频链接（yt-dlp），只在本机处理
+- 不会上传任何素材到第三方
+
+## 收录声明
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。

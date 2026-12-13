@@ -1,4 +1,4 @@
-{
+﻿{
   "name": "@local/dsh-aesthetic-profile",
   "version": "0.6.0",
   "private": true,
@@ -56,7 +56,8 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/USERNAME/dsh-aesthetic-profile.git"
+    "url": "https://github.com/HY1379-h/dsh-aesthetic-profile.git"
   },
-  "homepage": "https://github.com/USERNAME/dsh-aesthetic-profile#readme"
+  "homepage": "https://github.com/HY1379-h/dsh-aesthetic-profile#readme"
 }
+
